@@ -4,8 +4,8 @@ cask "simcleaner-pro" do
 
   url "https://github.com/Stepanokdev/SimCleaner/releases/download/pro-v#{version}/SimCleaner-Pro.dmg"
   name "simcleaner-pro"
-  desc "Mac app that shows every Xcode simulator on your disk, how much space each takes, and deletes the ones you don't use"
-  homepage "https://simcleaner.com"
+  desc "App that manages Xcode simulators on-disk"
+  homepage "https://simcleaner.com/"
 
   livecheck do
     url "https://simcleaner.com/updates/appcast.xml"
@@ -17,7 +17,7 @@ cask "simcleaner-pro" do
   app "SimCleaner Pro.app"
 
   zap trash: [
-         "~/Library/HTTPStorages/stepanok.com.SimCleaner-Pro",
-         "~/Library/Preferences/stepanok.com.SimCleaner-Pro.plist",
-       ]
+    "~/Library/HTTPStorages/stepanok.com.SimCleaner-Pro",
+    "~/Library/Preferences/stepanok.com.SimCleaner-Pro.plist",
+  ]
 end
